@@ -41,3 +41,7 @@ Supported quantities: W, kW, MW, mW; Pa, kPa, bar; m3/h, m³/h, L/s; m, mm, cm. 
 Use UTF-8 CSV or XLSX with unique headings in the first row. Formula and Excel error cells are rejected: provide calculated values or a values-only CSV. Store equipment identifiers as text in Excel; numeric display formatting is not preserved. The app supports 20 MB uploads and 100,000 rows per schedule. CSV source references use logical table rows, including blank rows.
 
 Saved comparisons include source snapshots in `data/reviews.sqlite3`; keep that database private. Apply review decisions before saving/exporting. This is a local review tool, not a multi-user audit system or an engineering safety certification. PDF extraction and cross-document contradiction detection are future work.
+
+## Inspiration
+
+Inspired by [Operon](https://www.operonsolutions.com/en)'s work on industrial engineering documents, Equipment Review focuses on comparing equipment schedules across revisions.
