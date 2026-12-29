@@ -1,0 +1,5 @@
+Tag,Equipment Type,Motor Power,Design Flow,Area
+p-101,Pump,7.5 kW,40 m3/h,Plant A
+P-102,Pump,10 kW,75 m3/h,Plant A
+F-201,Fan,2 kW,1200 m3/h,Roof
+HX-401,Heat exchanger,800 W,,Plant B

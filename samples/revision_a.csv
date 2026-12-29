@@ -1,0 +1,5 @@
+Equipment Tag,Type,Power,Flow,Location
+P-101,Pump,5 kW,40 m3/h,Plant A
+P-102,Pump,10000 W,75 m3/h,Plant A
+F-201,Fan,2 kW,1000 m3/h,Roof
+V-301,Valve,,,Plant B
